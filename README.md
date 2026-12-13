@@ -1,77 +1,69 @@
-# 🌩️ StormVR
+StormVR
 
-**Transformando smartphones em experiências de realidade virtual.**
+An open-source smartphone-based VR solution.
 
-O StormVR é um projeto independente criado por OLUKE, com o objetivo de transformar smartphones comuns em dispositivos de realidade virtual, oferecendo uma alternativa acessível para quem deseja experimentar VR sem precisar investir em um headset dedicado.
+StormVR is an independent project originally developed by OLUKE, designed to turn conventional smartphones into accessible virtual reality devices without requiring a dedicated VR headset.
 
----
+This fork is maintained by TheHalzman, with a focus on software development, platform compatibility, and technical improvements.
 
-## 🚀 Sobre o projeto
+Project Architecture
 
-O StormVR reúne diferentes componentes de software e hardware:
+Android Client
 
-### 📱 Aplicativo Android
-Aplicativo responsável pelas funcionalidades do StormVR no smartphone.
+Android application responsible for smartphone-side VR functionality and communication with the host system.
 
-[Configurar as mãos para jogar Blade & Sorcery no SteamVR](MAOS-STEAMVR.md)
+* SteamVR hand tracking configuration for Blade & Sorcery
 
-### 📱 Aplicativo para iPhone
+iOS Client
 
-Cliente nativo com rastreamento de cabeça 3DoF e 6DoF, gestos das mãos e modo controle por UDP. O vídeo do monitor SteamVR pode ser exibido no app durante o rastreamento.
+Native iOS client featuring:
 
-[Configuração no PC, build e exportação do IPA](Source/ios/README.md)
+* 3DoF and 6DoF head tracking
+* Hand gesture recognition
+* UDP-based controller mode
+* SteamVR monitor streaming during tracking
 
-### 🖥️ Driver Windows
-Driver de sistema para Windows responsável pela integração do StormVR com o computador.
+Build instructions, host configuration and IPA export
 
-### 🎮 Driver DroidDeck
-Driver que adiciona compatibilidade com os controles StormVR no DroidDeck, permitindo utilizar o smartphone como controle para jogos de PC VR, mesmo sem possuir um headset VR.
+Windows Driver
 
-### 🔧 Firmware ESP32
-Firmware desenvolvido para os controles baseados em ESP32.
+Windows system driver responsible for communication and integration between the StormVR client and the host computer.
 
----
+DroidDeck Driver
 
-## ⚠️ Estado do desenvolvimento
+Provides StormVR controller compatibility with DroidDeck, allowing smartphones to operate as input devices for PC VR applications without requiring a dedicated VR headset.
 
-O StormVR ainda está em desenvolvimento e não é um produto finalizado.
+ESP32 Firmware
 
-- Algumas funcionalidades podem estar incompletas.
-- Existem bugs e problemas de compatibilidade.
-- Alguns componentes ainda precisam de melhorias.
-- O funcionamento pode variar dependendo do dispositivo e da configuração utilizada.
+Embedded firmware for ESP32-based motion controllers and peripheral hardware.
 
----
+Development Status
 
-## 📜 Licença
+StormVR is currently under active development and should be considered experimental software.
 
-O arquivo `LICENSE` contém a licença GNU Affero General Public License v3.0 (AGPL-3.0).
+Certain features may be incomplete, and compatibility, tracking accuracy, stability, and performance may vary depending on the hardware and software configuration.
 
-Você pode utilizar, estudar, modificar e redistribuir o código, respeitando os termos da licença.
+Maintainers and Credits
 
-[Consultar a GNU AGPL v3.0](https://www.gnu.org/licenses/agpl-3.0.html).
+* OLUKE — Original creator and upstream developer.
+* TheHalzman — Fork maintainer and software developer.
 
-O texto completo da licença está disponível no arquivo `LICENSE` deste repositório.
+Upstream Project
 
----
+github.com/oluke0f-art
 
-## ☕ Apoie o desenvolvimento
+Support the Original Developer
 
-Gostou do StormVR? Que tal pagar um cafezinho com croissant? 🥐☕
+Support OLUKE via LivePix
 
-[☕ ME PAGUE UM CAFÉ COM CROISSANT — LIVEPIX](https://livepix.gg/oluke)
+License
 
----
+StormVR is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0).
 
-## 🌐 Minhas redes sociais
+Modification, distribution, and use of the source code are permitted under the terms of this license.
 
-- 🎵 **TikTok:** [@oluke28](https://www.tiktok.com/@oluke28)
-- 📸 **Instagram:** [@oluke.skull](https://www.instagram.com/oluke.skull/)
-- ▶️ **YouTube:** [@OLUKE.F](https://www.youtube.com/@OLUKE.F)
-- 💻 **GitHub:** [@oluke0f-art](https://github.com/oluke0f-art)
+See LICENSE for the complete license text.
 
----
+⸻
 
-**Desenvolvido por OLUKE.**
-
-🌩️ *StormVR — VR ao alcance de todos.*
+Originally developed by OLUKE. Fork maintained by TheHalzman.
